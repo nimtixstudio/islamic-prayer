@@ -1,0 +1,1 @@
+Public resources for the Islamic Prayer app
